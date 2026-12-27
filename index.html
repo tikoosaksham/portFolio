@@ -1,601 +1,86 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saksham Tikoo — Software Engineer, Google Cloud</title>
+<meta name="description" content="Software engineer at Google Cloud building distributed systems, enterprise entitlement platforms, and production AI agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,sans-serif;background:#0a0f1a;color:#e6edf7;line-height:1.65}
+a{color:#7dd3fc;text-decoration:none}.wrap{max-width:1060px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(10,15,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid #1e293b;z-index:9}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 24px}
+.logo{font-weight:900;letter-spacing:.02em}.links a{margin-left:22px;color:#cbd5e1;font-size:14px;font-weight:600}
+.hero{padding:96px 0 72px;background:radial-gradient(900px 420px at 20% 0%,rgba(56,189,248,.22),transparent),radial-gradient(700px 380px at 90% 10%,rgba(167,139,250,.18),transparent)}
+.eyebrow{font-family:"JetBrains Mono",monospace;color:#7dd3fc;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(44px,7vw,76px);line-height:1.02;letter-spacing:-.03em;margin:16px 0}
+.grad{background:linear-gradient(90deg,#7dd3fc,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:20px;color:#cbd5e1;max-width:760px}
+.cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}.btn{padding:13px 22px;border-radius:12px;font-weight:700;border:1px solid #334155;color:#e6edf7}
+.btn.primary{background:#38bdf8;color:#082f49;border-color:#38bdf8}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:56px 0 8px}
+.stat{background:#111827;border:1px solid #1e293b;border-radius:16px;padding:22px}.stat b{font-size:30px;display:block;color:#fff}.stat span{color:#94a3b8;font-size:14px}
+section{padding:72px 0}h2{font-size:34px;letter-spacing:-.02em;margin-bottom:8px}.kicker{color:#7dd3fc;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.lead{color:#cbd5e1;max-width:800px;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:#111827;border:1px solid #1e293b;border-radius:18px;padding:26px}.card:hover{border-color:#38bdf8}
+.card h3{font-size:19px;margin-bottom:8px}.card p{color:#a8b3c5;font-size:15px}.metric{color:#34d399;font-weight:800}
+.tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:12px;padding:4px 10px;border:1px solid #334155;border-radius:999px;color:#cbd5e1}
+.job{display:grid;grid-template-columns:220px 1fr;gap:28px;padding:30px 0;border-top:1px solid #1e293b}
+.job .when{color:#94a3b8;font-size:14px}.job h3{font-size:22px}.job .role{color:#7dd3fc;font-weight:700;margin-bottom:10px}
+.job li{color:#c3cede;margin:7px 0 7px 18px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:9px 15px;background:#111827;border:1px solid #263449;border-radius:999px;font-weight:600;font-size:14px}
+.contact{background:linear-gradient(135deg,#0c2a42,#1e1b4b);border:1px solid #334155;border-radius:24px;padding:44px;text-align:center}
+footer{padding:34px 0;color:#64748b;font-size:14px;border-top:1px solid #1e293b}
+@media(max-width:700px){.job{grid-template-columns:1fr}.links{display:none}}
+</style></head><body>
+<nav><div class="wrap"><div class="logo">Saksham Tikoo</div><div class="links"><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero"><div class="wrap">
+<div class="eyebrow">Software Engineer · Google Cloud · Bangalore</div>
+<h1>I build distributed systems<br><span class="grad">and production AI agents.</span></h1>
+<p class="sub">3+ years shipping enterprise platforms at Google Cloud and Morgan Stanley — entitlement systems across 6 microservices, subscription lifecycle automation, and LLM agents with real evaluation harnesses.</p>
+<div class="cta"><a class="btn primary" href="./Saksham_Tikoo_Resume.pdf" target="_blank">Download résumé</a><a class="btn" href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank">LinkedIn</a><a class="btn" href="https://github.com/tikoosaksham" target="_blank">GitHub</a></div>
+<div class="stats">
+<div class="stat"><b>6–10×</b><span>median latency speedup, entitlement engine</span></div>
+<div class="stat"><b>100%</b><span>production launch, zero SLA leakage</span></div>
+<div class="stat"><b>99%+</b><span>fewer batch pipeline timeouts</span></div>
+<div class="stat"><b>3,200+</b><span>lines of boilerplate eliminated by agent factory</span></div>
+</div></div></header>
 
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
-		type="text/css">
-	<link href="https://fonts.googleapis.com/css?family=Montserrat:400" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Poppins:400,800" rel="stylesheet">
-	<title>Saksham Tikoo</title>
+<section id="impact"><div class="wrap"><div class="kicker">Selected impact</div><h2>Work that moved numbers</h2>
+<p class="lead">Not demos. Production systems for enterprise customers, measured in latency, reliability, and revenue protection.</p>
+<div class="grid">
+<div class="card"><h3>Signal-driven entitlement engine</h3><p>Re-architected entitlement resolution with signal-driven caching. <span class="metric">6–10× median speedup, 4.5× p99 reduction, 85%+ less downstream fan-out</span>, validated at 2× peak load with zero errors.</p><div class="tags"><span class="tag">gRPC</span><span class="tag">Distributed systems</span><span class="tag">Caching</span></div></div>
+<div class="card"><h3>Enterprise support entitlements platform</h3><p>Led product-scoped bundled entitlements across <span class="metric">6 microservices</span>, shipped to 100% production with zero cross-offering SLA leakage.</p><div class="tags"><span class="tag">Microservices</span><span class="tag">Java</span><span class="tag">System design</span></div></div>
+<div class="card"><h3>Production AI agents</h3><p>Built a declarative LLM agent factory and autonomous on-call triage agent with <span class="metric">offline evals and drift detection</span>, eliminating 3,200+ lines of boilerplate.</p><div class="tags"><span class="tag">LLM agents</span><span class="tag">RAG</span><span class="tag">Evals</span></div></div>
+<div class="card"><h3>Zero-downtime data migration</h3><p>Led migration of tens of millions of rows to sharded, geo-replicated distributed SQL with <span class="metric">zero downtime</span> and formal SLOs.</p><div class="tags"><span class="tag">Spanner</span><span class="tag">SQL</span><span class="tag">Reliability</span></div></div>
+<div class="card"><h3>Subscription lifecycle automation</h3><p>Event-driven cancellation and ordering flows that <span class="metric">stop overbilling</span> and protect enterprise customer trust.</p><div class="tags"><span class="tag">Pub/Sub</span><span class="tag">Billing</span><span class="tag">Event-driven</span></div></div>
+<div class="card"><h3>Priority-customer cache</h3><p>Lock-free cache with <span class="metric">~200ns lookups and zero PII at rest</span> using HMAC-SHA256 and Tink, with 10× less heap.</p><div class="tags"><span class="tag">Performance</span><span class="tag">Security</span><span class="tag">Java</span></div></div>
+</div></div></section>
 
-	<link href="./css/style.css" rel="stylesheet" type="text/css">
-	<link rel="icon" href="./images/fav.png" type="image/png">
+<section id="experience"><div class="wrap"><div class="kicker">Experience</div><h2>Where I've shipped</h2>
+<div class="job"><div class="when">Jun 2025 — Present<br>Bangalore</div><div><h3>Google Cloud</h3><div class="role">Software Engineer, Team Lead — Support Infrastructure &amp; Platform Engineering</div><ul>
+<li>Own enterprise support entitlements, subscription lifecycle, and ordering platforms for cloud, security, analytics, and AI products.</li>
+<li>Declarative Protobuf registry and build-time SQL compiler unifying metadata across 9+ files, covering 60%+ of historical onboarding changes.</li>
+<li>Incident commander for production systems; architecture and code reviews, mentoring, formal SLOs.</li></ul></div></div>
+<div class="job"><div class="when">Aug 2023 — Mar 2025<br>Mumbai</div><div><h3>Morgan Stanley</h3><div class="role">Software Engineer</div><ul>
+<li>Built distributed caching platform (Hazelcast, MongoDB) cutting load times <b>72%</b>, from 25s to 7s.</li>
+<li>Modernized legacy .NET application to Angular with enterprise SSO.</li></ul></div></div>
+<div class="job"><div class="when">2019 — 2023<br>Mumbai</div><div><h3>VJTI</h3><div class="role">B.Tech Computer Engineering · CGPA 8.83/10</div><ul>
+<li>Head, Community of Coders — taught DSA to 200+ students.</li>
+<li>ICPC Regionalist, top 5% of 4,992 teams. CodeChef 1851, Codeforces 1580.</li></ul></div></div>
+</div></section>
 
-	<!-- <script src="./sendEmail.js"></script>
-	<script type="text/javascript">
-		(function(){
-		   emailjs.init("user_akEbzOx2lykwBlfAqdT59");
-		})();
-	 </script> -->
+<section id="projects"><div class="wrap"><div class="kicker">Research &amp; projects</div><h2>Beyond the day job</h2><div class="grid">
+<div class="card"><h3>TReLU — IEEE Xplore 2023</h3><p>Novel activation function for network intrusion detection, hybrid CNN + BiLSTM. Published at ICCCNT 2023.</p><div class="tags"><a class="tag" href="https://doi.org/10.1109/icccnt56998.2023.10306887" target="_blank">Read the paper ↗</a></div></div>
+<div class="card"><h3>MIRA outage simulator</h3><p>Fault-injection and on-call portal for rehearsing production incidents before they happen.</p><div class="tags"><span class="tag">Chaos engineering</span><span class="tag">Reliability</span></div></div>
+<div class="card"><h3>Visualize</h3><p>Interactive pathfinding visualizer — draw walls, watch A* and Dijkstra find the way.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Algorithms</span></div></div>
+</div></div></section>
 
-</head>
+<section id="skills"><div class="wrap"><div class="kicker">Toolbox</div><h2>Skills</h2><div class="skills">
+<span class="skill">Java</span><span class="skill">Python</span><span class="skill">Kotlin</span><span class="skill">TypeScript</span><span class="skill">SQL</span><span class="skill">gRPC</span><span class="skill">Protobuf</span><span class="skill">Pub/Sub</span><span class="skill">Spanner</span><span class="skill">Distributed systems</span><span class="skill">LLM agents</span><span class="skill">RAG</span><span class="skill">Evals</span><span class="skill">React</span><span class="skill">Angular</span><span class="skill">System design</span>
+</div></div></section>
 
-<body id="myPage" data-spy="scroll" data-target=".navbar" data-offset="60">
-
-	<!-- Navigation bar -->
-	<nav class="navbar navbar-default navbar-fixed-top" style="display:none">
-		<div class="container">
-			<div class="navbar-header">
-				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-				</button>
-			</div>
-			<div class="collapse navbar-collapse" id="myNavbar">
-				<ul class="nav navbar-nav navbar-right">
-					<li class="active"><a href="#home">Home</a></li>
-					<li><a href="#about">About</a></li>
-					<li><a href="#work">Work Experience</a></li>
-					<li><a href="#projects">Projects</a></li>
-					<li><a href="#extra">Extra-Curricular</a></li>
-					<li><a href="#contact">Contact Me</a></li>
-				</ul>
-			</div>
-		</div>
-	</nav>
-
-	<!-- Home -->
-	<div id="home">
-		<div class="jumbotron text-center">
-			<h3>Hello World! I'm</h3>
-			<h1>Saksham Tikoo</h1>
-			<p> Software Engineer, Google Cloud | Distributed Systems and AI Agents </p>
-			<div class="row ">
-				<div class="col-12 button-cv">
-					<a href="./Saksham_Tikoo_Resume.pdf" title="Download CV" class="button button-primary" target="_blank">Download
-						CV</a>
-				</div>
-			</div>
-			<ul class="intro-social">
-				<li><a href="https://github.com/tikoosaksham" target="_blank"><i class="fa fa-github"></i></a></li>
-				<li><a href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-			</ul>
-		</div>
-	</div>
-
-	<!-- About -->
-	<div id="about" class="container-fluid">
-		<div class="about-title">
-			<div class="row">
-				<div class="col-sm-6 left-column">
-					<h3>ABOUT</h3>
-					<h1>Let me Introduce Myself</h1>
-					<div class="row">
-						<div class="col-sm-4">
-							<img src="images/saksham.jpeg" class="logo" alt="Saksham Tikoo">
-						</div>
-						<div class="col-sm-8">
-							<ul class="info-list">
-								<li>
-									<strong>Full Name:</strong>
-									<div>Saksham Tikoo</div>
-								</li>
-								<li>
-									<strong>Place:</strong>
-									<div>Bangalore, India</div>
-								</li>
-								<li>
-									<strong>Email:</strong>
-									<div>tikoosaksham@gmail.com</div>
-								</li>
-							</ul>
-						</div>
-					</div>
-					<h4>
-						I am a software engineer at Google Cloud in Bangalore, building distributed systems for enterprise support entitlements, subscription lifecycle, and AI-assisted engineering. My work includes a signal-driven entitlement engine with 6-10x median latency improvement, a declarative product registry and build-time SQL compiler, zero-downtime distributed database migration, and production LLM agents with offline evaluation harnesses.
-						<br>
-						Previously at Morgan Stanley, I built distributed caching platforms and modernized enterprise applications. I graduated from Veermata Jijabai Technological Institute (VJTI), Mumbai, and published TReLU, a novel activation function for network intrusion detection, at IEEE ICCCNT 2023.
-</h4>
-				</div>
-				<div class="col-sm-1"></div>
-				<div class="col-sm-4 right-column">
-					<h2>Skills and Proficiencies</h2>
-					<ul class="skill-bars">
-						<li>
-							<strong>Angular</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>AWS</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>C</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>C++</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Django</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Docker</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Firebase</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Firestore</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Flask</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Hazelcast</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Jenkins</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Java</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Javascript</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>MongoDB</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>NodeJS</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Python</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>React</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>React Native</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Redis</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>SQL</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Springboot</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Spark</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>TypeScript</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-					</ul>
-
-				</div>
-			</div>
-		</div>
-	</div>
-
-
-	<!-- Projects -->
-	<div id="dummy" class="container-fluid text-center">
-		<h3 style="color: #B0ED60" class="project-section-title">Projects</h3>
-		<h1 style="color: white; font-family: poppins; font-size: 36px; font-weight: 900;">Check out my work</h1></br>
-		<div class="timeline">
-			<div class="entry">
-				<div class="title">
-					<h3 style="color: white;">TReLU</h3>
-					<p style="color: #B0ED60;">Research Paper</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li style="color: white;">
-							Proposed a new method to train Network Intrusion Detection Systems introducing a novel activation function
-							TReLU.
-							Implemented hybrid model of CNN and BiLSTM with SMOTE and stratified K cross validation for data
-							augmentation.
-							Paper was presented at the 14th ICCCNT 2023 and has been published in the IEEE Xplore.
-						</li>
-					</ul>
-				</div>
-			</div>
-			<div class="entry">
-				<div class="title">
-					<h3 style="color: white;">VJTI Helper</h3>
-					<p style="color: #B0ED60;">React Native, Firebase</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li style="color: white;">Developed an application for college students to keep track of the college
-							specific activities like
-							class attendance, student percentage, GPA, TODO tasks, notices, and updates from the college.
-							Stored user data in Firestore. Also used pie charts and graphs to visualize data like student’s
-							attendance.
-						</li>
-					</ul>
-				</div>
-			</div>
-			<div class="entry">
-				<div class="title">
-					<h3 style="color: white;">Nirman</h3>
-					<p style="color: #B0ED60;">Python, EJS, Javascript</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li style="color: white;">A web application to collect data from the dark web and processing it to
-							categorize relevant or
-							irrelevant data.
-							Used ConceptNet to extract intelligence and generate email requests for proprietary databases using amazon
-							SES.
-						</li>
-					</ul>
-				</div>
-			</div>
-			<div class="entry">
-				<div class="title">
-					<h3 style="color: white;">Visualize</h3>
-					<p style="color: #B0ED60;">Javascript, HTML</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li style="color: white;">Visualize is a visualizing tool that shows how different pathfinding algorithms
-							work.
-							The program's objective is to go from the start cell to the end cell using a pathfinding algorithm.
-							You can draw walls by clicking or holding down the mouse over cells. Once the algorithm has found the end
-							cell,
-							the optimal path will be illuminated in yellow.
-						</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-	</div>
-
-	<!-- Work Experience -->
-	<div id="projects" class="container-fluid text-center">
-		<h3 style="color: #B0ED60;">Work Experience</h3>
-		<h1 class="text-center">My history
-			includes</h1></br>
-		<!-- <h1>Check out my work</h1></br> -->
-		<div class="timeline">
-
-			<div class="entry">
-				<div class="title">
-					<h3>Google Cloud</h3>
-					<p>Software Engineer, Team Lead</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li>Lead product-scoped enterprise support entitlements across 6 microservices, shipped to 100% production with zero cross-offering SLA leakage.</li>
-						<li>Designed a signal-driven entitlement engine: 6-10x median latency speedup, 4.5x p99 reduction, over 85% less downstream fan-out.</li>
-						<li>Built declarative LLM agent factory and autonomous on-call triage agent with offline evals and drift detection.</li>
-						<li>Led zero-downtime migration to sharded, geo-replicated distributed SQL; cut batch pipeline timeouts by over 99%.</li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="entry">
-				<div class="title">
-					<h3>Morgan Stanley</h3>
-					<p>Software Engineer</p>
-				</div>
-
-				<div class="body">
-					<ul>
-						<li>
-							Redesigned and modernized a legacy application to provide business users with actionable insights into the
-							impact of Funds
-							and their Managers on the firm’s performance, empowering them to make data-driven, strategic decisions.
-						</li>
-						<li>
-							Implemented 2 tier caching mechanism for the application, achieving a 72% reduction in processing latency.
-							This opti-
-							mization decreased the application load time from 25 seconds to just 7 seconds.
-						</li>
-						<li>
-							Currently developing a unified caching solution using Redis and MongoDB which will serve multiple
-							applications across
-							the organization.
-						</li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="entry">
-				<div class="title">
-					<h3>Morgan Stanley</h3>
-					<p>Software Engineer Intern</p>
-				</div>
-
-				<div class="body">
-					<ul>
-						<li>
-							Worked on redesigning an Application written 16 years back at the firm, where I upgraded the code-base to
-							Angular 12
-							improving the UI and UX making it easier to use hence bringing down the training cost.
-						</li>
-						<li>
-							Also Implemented SSO for this application to enable seamless user interaction between apps and auto
-							populate dynamic
-							fields by using access tokens. This enhanced the overall customer experience for the app.
-						</li>
-						<li>
-							Modularized the monolithic registration form which reduced the overall wait time and helped reduce UI lag.
-						</li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="entry">
-				<div class="title">
-					<h3>iMocha</h3>
-					<p>Tester and Problem Setter</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li>
-							Created coding challenges based on Data Structures and Algorithms. These challenges were used by our
-							clients for
-							recruiting tech talent and were an integral part of making hiring decisions.
-						</li>
-						<li>
-							As part of my job, I also provided solutions to the problems and verified the solutions provided by
-							others.
-						</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-	</div>
-
-	<!-- Extra Curricular -->
-	<div id="extra" class="container-fluid services_section">
-		<h3 class="text-center" style="padding-bottom: 7px;">Extra-Curricular</h3>
-		<h1 class="text-center" style="color:white">Take a Look at my non-scholastics</h1>
-		<br>
-		<div class="container">
-			<div class="services">
-				<div class="row clearfix text-justify">
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-book"></span></div>
-							<h3>Leadership</h3>
-							<div class="text">
-								As the lead of the coding cummunity of my college, CoC, I taught C++,
-								advanced DSA, web and app development.
-							</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-certificate"></span></div>
-							<h3>Events Participation</h3>
-							<div class="text">
-								<!-- <span><a href="#" target="_blank">Take a look</a></span><br> -->
-								Weather it be a Quiz, a Coding Competition, a hackathon or Paper Presentation. I have
-								participated and won in various such events.
-							</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-hand-pointer-o"></span></div>
-							<h3>Volunteering</h3>
-							<div class="text">
-								<!-- <span><a href="#" target="_blank">Take a look</a></span><br> -->
-								I have coordinated various events in leadership role as a Head for CoC,
-								organized multiple coding events in my college like “Codetracks”, “CTF” and ”Codestorm”
-							</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-anchor"></span></div>
-							<h3>Mentoring</h3>
-							<div class="text">
-								I have mentored others for by conducting several open and closed workshops and guided
-								them in their software development projects and competitive programming journey.
-							</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-dribbble"></span></div>
-							<h3>Sports</h3>
-							<div class="text">I like to play Table Tennis, Chess and Vollyball.
-								In my leisure time I do swimming and sometimes go for a bike ride</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-flask"></span></div>
-							<h3>Giving back</h3>
-							<div class="text">I keep myself involved with philanthrophy work, be it teaching underpriviledged children
-								or cleaning beaches on weekends or reviewing resumes of specially abled students.
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-
-	<!-- Contact -->
-	<div id="contact" class="container-fluid bg-black">
-		<div class="row">
-			<p class="col-sm-7 contact-title">I would love to hear from you. Feel free to reach out.</p>
-		</div>
-		<div class="row">
-			<div class="col-sm-4 address-icons">
-				<p><span class="glyphicon glyphicon-map-marker"></span> Bangalore, India</p>
-				<p><span class="glyphicon glyphicon-envelope"></span> tikoosaksham@gmail.com</p>
-			</div>
-			<div class="col-sm-1"></div>
-			<div class="col-sm-7 slideanim">
-				<form action="contact-form.php" method="post">
-					<div class="row">
-						<div class="col-sm-6 form-group">
-							<input class="form-control" id="name" name="name" placeholder="Name" type="text" required>
-						</div>
-						<div class="col-sm-6 form-group">
-							<input class="form-control" id="email" name="email" placeholder="Email" type="email" required>
-						</div>
-					</div>
-					<textarea class="form-control" id="comments" name="comments" placeholder="Comment" rows="5"
-						required></textarea><br>
-					<div class="row">
-						<div class="col-sm-12 form-group">
-							<button class="btn btn-lg btn-default pull-right send-btn" type="submit">Send</button>
-						</div>
-					</div>
-				</form>
-			</div>
-		</div>
-	</div>
-
-	<!-- Footer -->
-	<footer class="container-fluid text-center" style="padding-bottom:20px">
-		<a href="#myPage" title="To Top">
-			<span class="glyphicon glyphicon-chevron-up"></span>
-		</a>
-		<div class="footer-credits">
-			Designed and Developed by
-			<a href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank" style="color: #B0ED60">Saksham Tikoo</a>
-		</div>
-		<div>
-			<img src="images/bootstrap.png" alt="Bootstrap" title="Bootstrap">
-		</div>
-	</footer>
-
-	<script>
-		$(document).ready(function () {
-			$(".navbar a, footer a[href='#myPage'], #about a").on('click', function (event) {
-				if (this.hash !== "") {
-					// Prevent default anchor click behavior
-					event.preventDefault();
-					// Store hash
-					var hash = this.hash;
-					// Using jQuery's animate() method to add smooth page scroll
-					$('html, body').animate({
-						scrollTop: $(hash).offset().top
-					}, 900, function () {
-						// Add hash (#) to URL when done scrolling (default click behavior)
-						window.location.hash = hash;
-					});
-				}
-			});
-
-			$(window).scroll(function () {
-				$(".slideanim").each(function () {
-					var pos = $(this).offset().top;
-
-					var winTop = $(window).scrollTop();
-					if (pos < winTop + 600) {
-						$(this).addClass("slide");
-					}
-				});
-			});
-		});
-		(function ($) {
-			$(document).ready(function () {
-				// fade in .navbar
-				$(function () {
-					$(window).scroll(function () {
-						// set distance user needs to scroll before we start fadeIn
-						if ($(this).scrollTop() > 100) {
-							$('.navbar').fadeIn();
-						} else {
-							$('.navbar').fadeOut();
-						}
-					});
-				});
-			});
-		}(jQuery));
-
-	</script>
-
-</body>
-
-</html>
+<section id="contact"><div class="wrap"><div class="contact"><h2>Let's build something that scales.</h2>
+<p class="lead" style="margin:12px auto 26px">Open to conversations about distributed systems, enterprise platforms, and applied AI.</p>
+<div class="cta" style="justify-content:center"><a class="btn primary" href="mailto:tikoosaksham@gmail.com">tikoosaksham@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank">LinkedIn</a></div>
+</div></div></section>
+<footer><div class="wrap">© Saksham Tikoo · Bangalore, India · Built with plain HTML/CSS, no trackers.</div></footer>
+</body></html>
