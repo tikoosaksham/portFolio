@@ -2,601 +2,553 @@
 <html lang="en">
 
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
-		type="text/css">
-	<link href="https://fonts.googleapis.com/css?family=Montserrat:400" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Poppins:400,800" rel="stylesheet">
-	<title>Saksham Tikoo</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saksham Tikoo · Software Engineer, Google Cloud</title>
+  <meta name="description" content="Saksham Tikoo is a Software Engineer at Google Cloud building low-latency distributed systems, zero-downtime Cloud Spanner migrations, and evaluated production AI agents.">
+  <meta name="author" content="Saksham Tikoo">
+  <meta name="theme-color" content="#f8f9ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
 
-	<link href="./css/style.css" rel="stylesheet" type="text/css">
-	<link rel="icon" href="./images/fav.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Saksham Tikoo · Software Engineer, Google Cloud">
+  <meta property="og:description" content="Software Engineer on Google Cloud Support Infrastructure. Low-latency gRPC systems, distributed SQL, and production LLM agents.">
+  <meta property="og:url" content="https://tikoosaksham.github.io/portFolio/">
+  <meta property="og:image" content="https://tikoosaksham.github.io/portFolio/images/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
-	<!-- <script src="./sendEmail.js"></script>
-	<script type="text/javascript">
-		(function(){
-		   emailjs.init("user_akEbzOx2lykwBlfAqdT59");
-		})();
-	 </script> -->
+  <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="./images/fav.png" type="image/png">
+  <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+  <link rel="preload" as="image" href="./images/avatar.webp" type="image/webp">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400..600&family=Google+Sans+Flex:opsz,wght,ROND@6..144,300..800,0..100&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css">
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('st-m3-theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Saksham Tikoo",
+      "jobTitle": "Software Engineer, Google Cloud",
+      "worksFor": { "@type": "Organization", "name": "Google" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Veermata Jijabai Technological Institute (VJTI)" },
+      "email": "mailto:tikoosaksham@gmail.com",
+      "url": "https://tikoosaksham.github.io/portFolio/",
+      "image": "https://tikoosaksham.github.io/portFolio/images/og-card.png",
+      "sameAs": [
+        "https://github.com/tikoosaksham",
+        "https://www.linkedin.com/in/sakshamtikoo/",
+        "https://doi.org/10.1109/icccnt56998.2023.10306887"
+      ]
+    }
+  </script>
 </head>
 
-<body id="myPage" data-spy="scroll" data-target=".navbar" data-offset="60">
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-	<!-- Navigation bar -->
-	<nav class="navbar navbar-default navbar-fixed-top" style="display:none">
-		<div class="container">
-			<div class="navbar-header">
-				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-				</button>
-			</div>
-			<div class="collapse navbar-collapse" id="myNavbar">
-				<ul class="nav navbar-nav navbar-right">
-					<li class="active"><a href="#home">Home</a></li>
-					<li><a href="#about">About</a></li>
-					<li><a href="#work">Work Experience</a></li>
-					<li><a href="#projects">Projects</a></li>
-					<li><a href="#extra">Extra-Curricular</a></li>
-					<li><a href="#contact">Contact Me</a></li>
-				</ul>
-			</div>
-		</div>
-	</nav>
+  <!-- M3 Expressive shape library (reused via <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="sh-cookie" viewBox="0 0 200 200"><path d="M100.0 5.0 L103.3 5.6 L106.5 7.2 L109.5 9.6 L112.3 12.5 L114.9 15.3 L117.5 17.7 L120.1 19.3 L122.9 20.1 L126.0 20.0 L129.4 19.2 L133.1 18.1 L137.0 17.0 L140.8 16.4 L144.4 16.6 L147.5 17.7 L150.1 19.9 L152.0 22.9 L153.4 26.5 L154.4 30.4 L155.3 34.1 L156.3 37.5 L157.7 40.2 L159.8 42.3 L162.5 43.7 L165.9 44.7 L169.6 45.6 L173.5 46.6 L177.1 48.0 L180.1 49.9 L182.3 52.5 L183.4 55.6 L183.6 59.2 L183.0 63.0 L181.9 66.9 L180.8 70.6 L180.0 74.0 L179.9 77.1 L180.7 79.9 L182.3 82.5 L184.7 85.1 L187.5 87.7 L190.4 90.5 L192.8 93.5 L194.4 96.7 L195.0 100.0 L194.4 103.3 L192.8 106.5 L190.4 109.5 L187.5 112.3 L184.7 114.9 L182.3 117.5 L180.7 120.1 L179.9 122.9 L180.0 126.0 L180.8 129.4 L181.9 133.1 L183.0 137.0 L183.6 140.8 L183.4 144.4 L182.3 147.5 L180.1 150.1 L177.1 152.0 L173.5 153.4 L169.6 154.4 L165.9 155.3 L162.5 156.3 L159.8 157.7 L157.7 159.8 L156.3 162.5 L155.3 165.9 L154.4 169.6 L153.4 173.5 L152.0 177.1 L150.1 180.1 L147.5 182.3 L144.4 183.4 L140.8 183.6 L137.0 183.0 L133.1 181.9 L129.4 180.8 L126.0 180.0 L122.9 179.9 L120.1 180.7 L117.5 182.3 L114.9 184.7 L112.3 187.5 L109.5 190.4 L106.5 192.8 L103.3 194.4 L100.0 195.0 L96.7 194.4 L93.5 192.8 L90.5 190.4 L87.7 187.5 L85.1 184.7 L82.5 182.3 L79.9 180.7 L77.1 179.9 L74.0 180.0 L70.6 180.8 L66.9 181.9 L63.0 183.0 L59.2 183.6 L55.6 183.4 L52.5 182.3 L49.9 180.1 L48.0 177.1 L46.6 173.5 L45.6 169.6 L44.7 165.9 L43.7 162.5 L42.3 159.8 L40.2 157.7 L37.5 156.3 L34.1 155.3 L30.4 154.4 L26.5 153.4 L22.9 152.0 L19.9 150.1 L17.7 147.5 L16.6 144.4 L16.4 140.8 L17.0 137.0 L18.1 133.1 L19.2 129.4 L20.0 126.0 L20.1 122.9 L19.3 120.1 L17.7 117.5 L15.3 114.9 L12.5 112.3 L9.6 109.5 L7.2 106.5 L5.6 103.3 L5.0 100.0 L5.6 96.7 L7.2 93.5 L9.6 90.5 L12.5 87.7 L15.3 85.1 L17.7 82.5 L19.3 79.9 L20.1 77.1 L20.0 74.0 L19.2 70.6 L18.1 66.9 L17.0 63.0 L16.4 59.2 L16.6 55.6 L17.7 52.5 L19.9 49.9 L22.9 48.0 L26.5 46.6 L30.4 45.6 L34.1 44.7 L37.5 43.7 L40.2 42.3 L42.3 40.2 L43.7 37.5 L44.7 34.1 L45.6 30.4 L46.6 26.5 L48.0 22.9 L49.9 19.9 L52.5 17.7 L55.6 16.6 L59.2 16.4 L63.0 17.0 L66.9 18.1 L70.6 19.2 L74.0 20.0 L77.1 20.1 L79.9 19.3 L82.5 17.7 L85.1 15.3 L87.7 12.5 L90.5 9.6 L93.5 7.2 L96.7 5.6Z"/></symbol>
+      <symbol id="sh-flower" viewBox="0 0 200 200"><path d="M100.0 5.0 L103.3 5.6 L106.5 7.5 L109.4 10.5 L112.0 14.3 L114.3 18.7 L116.3 23.3 L118.0 27.8 L119.5 32.0 L121.0 35.5 L122.5 38.1 L124.4 39.7 L126.6 40.3 L129.3 40.0 L132.5 38.9 L136.2 37.2 L140.5 35.2 L145.0 33.2 L149.7 31.5 L154.4 30.3 L158.8 29.9 L162.7 30.4 L165.9 31.8 L168.2 34.1 L169.6 37.3 L170.1 41.2 L169.7 45.6 L168.5 50.3 L166.8 55.0 L164.8 59.5 L162.8 63.7 L161.1 67.5 L160.0 70.7 L159.7 73.4 L160.3 75.6 L161.9 77.5 L164.5 79.0 L168.0 80.5 L172.2 82.0 L176.7 83.7 L181.3 85.7 L185.7 88.0 L189.5 90.6 L192.5 93.5 L194.4 96.7 L195.0 100.0 L194.4 103.3 L192.5 106.5 L189.5 109.4 L185.7 112.0 L181.3 114.3 L176.7 116.3 L172.2 118.0 L168.0 119.5 L164.5 121.0 L161.9 122.5 L160.3 124.4 L159.7 126.6 L160.0 129.3 L161.1 132.5 L162.8 136.2 L164.8 140.5 L166.8 145.0 L168.5 149.7 L169.7 154.4 L170.1 158.8 L169.6 162.7 L168.2 165.9 L165.9 168.2 L162.7 169.6 L158.8 170.1 L154.4 169.7 L149.7 168.5 L145.0 166.8 L140.5 164.8 L136.2 162.8 L132.5 161.1 L129.3 160.0 L126.6 159.7 L124.4 160.3 L122.5 161.9 L121.0 164.5 L119.5 168.0 L118.0 172.2 L116.3 176.7 L114.3 181.3 L112.0 185.7 L109.4 189.5 L106.5 192.5 L103.3 194.4 L100.0 195.0 L96.7 194.4 L93.5 192.5 L90.6 189.5 L88.0 185.7 L85.7 181.3 L83.7 176.7 L82.0 172.2 L80.5 168.0 L79.0 164.5 L77.5 161.9 L75.6 160.3 L73.4 159.7 L70.7 160.0 L67.5 161.1 L63.7 162.8 L59.5 164.8 L55.0 166.8 L50.3 168.5 L45.6 169.7 L41.2 170.1 L37.3 169.6 L34.1 168.2 L31.8 165.9 L30.4 162.7 L29.9 158.8 L30.3 154.4 L31.5 149.7 L33.2 145.0 L35.2 140.5 L37.2 136.3 L38.9 132.5 L40.0 129.3 L40.3 126.6 L39.7 124.4 L38.1 122.5 L35.5 121.0 L32.0 119.5 L27.8 118.0 L23.3 116.3 L18.7 114.3 L14.3 112.0 L10.5 109.4 L7.5 106.5 L5.6 103.3 L5.0 100.0 L5.6 96.7 L7.5 93.5 L10.5 90.6 L14.3 88.0 L18.7 85.7 L23.3 83.7 L27.8 82.0 L32.0 80.5 L35.5 79.0 L38.1 77.5 L39.7 75.6 L40.3 73.4 L40.0 70.7 L38.9 67.5 L37.2 63.7 L35.2 59.5 L33.2 55.0 L31.5 50.3 L30.3 45.6 L29.9 41.2 L30.4 37.3 L31.8 34.1 L34.1 31.8 L37.3 30.4 L41.2 29.9 L45.6 30.3 L50.3 31.5 L55.0 33.2 L59.5 35.2 L63.7 37.2 L67.5 38.9 L70.7 40.0 L73.4 40.3 L75.6 39.7 L77.5 38.1 L79.0 35.5 L80.5 32.0 L82.0 27.8 L83.7 23.3 L85.7 18.7 L88.0 14.3 L90.6 10.5 L93.5 7.5 L96.7 5.6Z"/></symbol>
+      <symbol id="sh-clover" viewBox="0 0 200 200"><path d="M100.0 52.0 L101.7 51.8 L103.4 51.2 L105.2 50.2 L107.2 48.9 L109.3 47.2 L111.6 45.3 L114.2 43.2 L116.9 40.9 L120.0 38.6 L123.2 36.3 L126.7 34.0 L130.3 31.9 L134.1 30.1 L138.0 28.5 L142.0 27.3 L146.0 26.4 L149.9 26.0 L153.7 26.0 L157.4 26.6 L160.8 27.6 L163.9 29.0 L166.6 31.0 L169.0 33.4 L171.0 36.1 L172.4 39.2 L173.4 42.6 L174.0 46.3 L174.0 50.1 L173.6 54.0 L172.7 58.0 L171.5 62.0 L169.9 65.9 L168.1 69.7 L166.0 73.3 L163.7 76.8 L161.4 80.0 L159.1 83.1 L156.8 85.8 L154.7 88.4 L152.8 90.7 L151.1 92.8 L149.8 94.8 L148.8 96.6 L148.2 98.3 L148.0 100.0 L148.2 101.7 L148.8 103.4 L149.8 105.2 L151.1 107.2 L152.8 109.3 L154.7 111.6 L156.8 114.2 L159.1 116.9 L161.4 120.0 L163.7 123.2 L166.0 126.7 L168.1 130.3 L169.9 134.1 L171.5 138.0 L172.7 142.0 L173.6 146.0 L174.0 149.9 L174.0 153.7 L173.4 157.4 L172.4 160.8 L171.0 163.9 L169.0 166.6 L166.6 169.0 L163.9 171.0 L160.8 172.4 L157.4 173.4 L153.7 174.0 L149.9 174.0 L146.0 173.6 L142.0 172.7 L138.0 171.5 L134.1 169.9 L130.3 168.1 L126.7 166.0 L123.2 163.7 L120.0 161.4 L116.9 159.1 L114.2 156.8 L111.6 154.7 L109.3 152.8 L107.2 151.1 L105.2 149.8 L103.4 148.8 L101.7 148.2 L100.0 148.0 L98.3 148.2 L96.6 148.8 L94.8 149.8 L92.8 151.1 L90.7 152.8 L88.4 154.7 L85.8 156.8 L83.1 159.1 L80.0 161.4 L76.8 163.7 L73.3 166.0 L69.7 168.1 L65.9 169.9 L62.0 171.5 L58.0 172.7 L54.0 173.6 L50.1 174.0 L46.3 174.0 L42.6 173.4 L39.2 172.4 L36.1 171.0 L33.4 169.0 L31.0 166.6 L29.0 163.9 L27.6 160.8 L26.6 157.4 L26.0 153.7 L26.0 149.9 L26.4 146.0 L27.3 142.0 L28.5 138.0 L30.1 134.1 L31.9 130.3 L34.0 126.7 L36.3 123.2 L38.6 120.0 L40.9 116.9 L43.2 114.2 L45.3 111.6 L47.2 109.3 L48.9 107.2 L50.2 105.2 L51.2 103.4 L51.8 101.7 L52.0 100.0 L51.8 98.3 L51.2 96.6 L50.2 94.8 L48.9 92.8 L47.2 90.7 L45.3 88.4 L43.2 85.8 L40.9 83.1 L38.6 80.0 L36.3 76.8 L34.0 73.3 L31.9 69.7 L30.1 65.9 L28.5 62.0 L27.3 58.0 L26.4 54.0 L26.0 50.1 L26.0 46.3 L26.6 42.6 L27.6 39.2 L29.0 36.1 L31.0 33.4 L33.4 31.0 L36.1 29.0 L39.2 27.6 L42.6 26.6 L46.3 26.0 L50.1 26.0 L54.0 26.4 L58.0 27.3 L62.0 28.5 L65.9 30.1 L69.7 31.9 L73.3 34.0 L76.8 36.3 L80.0 38.6 L83.1 40.9 L85.8 43.2 L88.4 45.3 L90.7 47.2 L92.8 48.9 L94.8 50.2 L96.6 51.2 L98.3 51.8Z"/></symbol>
+      <symbol id="sh-burst" viewBox="0 0 200 200"><path d="M100.0 5.0 L103.3 5.6 L106.5 7.3 L109.5 10.0 L112.2 13.3 L114.7 16.8 L116.9 20.3 L119.1 23.2 L121.4 25.5 L123.8 26.8 L126.5 27.1 L129.6 26.7 L133.1 25.5 L137.0 24.1 L141.1 22.7 L145.2 21.6 L149.2 21.2 L152.8 21.7 L155.8 23.1 L158.2 25.6 L159.7 28.8 L160.6 32.7 L160.8 37.0 L160.7 41.3 L160.6 45.5 L160.6 49.2 L161.1 52.3 L162.3 54.7 L164.3 56.6 L167.1 58.1 L170.6 59.3 L174.6 60.4 L178.7 61.6 L182.7 63.2 L186.1 65.2 L188.8 67.7 L190.4 70.6 L190.8 74.0 L190.1 77.5 L188.5 81.2 L186.2 84.8 L183.6 88.2 L181.1 91.5 L178.9 94.5 L177.5 97.3 L177.0 100.0 L177.5 102.7 L178.9 105.5 L181.1 108.5 L183.6 111.8 L186.2 115.2 L188.5 118.8 L190.1 122.5 L190.8 126.0 L190.4 129.4 L188.8 132.3 L186.1 134.8 L182.7 136.8 L178.7 138.4 L174.6 139.6 L170.6 140.8 L167.1 141.9 L164.3 143.4 L162.3 145.3 L161.1 147.7 L160.6 150.8 L160.6 154.5 L160.7 158.7 L160.8 163.0 L160.6 167.3 L159.7 171.2 L158.2 174.4 L155.8 176.9 L152.8 178.3 L149.2 178.8 L145.2 178.4 L141.1 177.3 L137.0 175.9 L133.1 174.5 L129.6 173.3 L126.5 172.9 L123.8 173.2 L121.4 174.5 L119.1 176.8 L116.9 179.7 L114.7 183.2 L112.2 186.7 L109.5 190.0 L106.5 192.7 L103.3 194.4 L100.0 195.0 L96.7 194.4 L93.5 192.7 L90.5 190.0 L87.8 186.7 L85.3 183.2 L83.1 179.7 L80.9 176.8 L78.6 174.5 L76.2 173.2 L73.5 172.9 L70.4 173.3 L66.9 174.5 L63.0 175.9 L58.9 177.3 L54.7 178.4 L50.8 178.8 L47.2 178.3 L44.2 176.9 L41.8 174.4 L40.3 171.2 L39.4 167.3 L39.2 163.0 L39.3 158.7 L39.4 154.5 L39.4 150.8 L38.9 147.7 L37.7 145.3 L35.7 143.4 L32.9 141.9 L29.4 140.8 L25.4 139.6 L21.3 138.4 L17.3 136.8 L13.9 134.8 L11.2 132.3 L9.6 129.4 L9.2 126.0 L9.9 122.5 L11.5 118.8 L13.8 115.2 L16.4 111.8 L18.9 108.5 L21.1 105.5 L22.5 102.7 L23.0 100.0 L22.5 97.3 L21.1 94.5 L18.9 91.5 L16.4 88.2 L13.8 84.8 L11.5 81.2 L9.9 77.5 L9.2 74.0 L9.6 70.6 L11.2 67.7 L13.9 65.2 L17.3 63.2 L21.3 61.6 L25.4 60.4 L29.4 59.3 L32.9 58.1 L35.7 56.6 L37.7 54.7 L38.9 52.3 L39.4 49.2 L39.4 45.5 L39.3 41.3 L39.2 37.0 L39.4 32.7 L40.3 28.8 L41.8 25.6 L44.2 23.1 L47.2 21.7 L50.8 21.2 L54.7 21.6 L58.9 22.7 L63.0 24.1 L66.9 25.5 L70.4 26.7 L73.5 27.1 L76.2 26.8 L78.6 25.5 L80.9 23.2 L83.1 20.3 L85.3 16.8 L87.8 13.3 L90.5 10.0 L93.5 7.3 L96.7 5.6Z"/></symbol>
+      <symbol id="sh-pill" viewBox="0 0 200 200"><rect x="10" y="55" width="180" height="90" rx="45"/></symbol>
+      <symbol id="sh-arch" viewBox="0 0 200 200"><path d="M20 190V100a80 80 0 0 1 160 0v90z"/></symbol>
+    </defs>
+  </svg>
 
-	<!-- Home -->
-	<div id="home">
-		<div class="jumbotron text-center">
-			<h3>Hello World! I'm</h3>
-			<h1>Saksham Tikoo</h1>
-			<p> Computer Engineer | Software Developer </p>
-			<div class="row ">
-				<div class="col-12 button-cv">
-					<a href="./Resume___MSCS.pdf" title="Download CV" class="button button-primary" target="_blank">Download
-						CV</a>
-				</div>
-			</div>
-			<ul class="intro-social">
-				<li><a href="https://github.com/tikoosaksham" target="_blank"><i class="fa fa-github"></i></a></li>
-				<li><a href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-			</ul>
-		</div>
-	</div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
 
-	<!-- About -->
-	<div id="about" class="container-fluid">
-		<div class="about-title">
-			<div class="row">
-				<div class="col-sm-6 left-column">
-					<h3>ABOUT</h3>
-					<h1>Let me Introduce Myself</h1>
-					<div class="row">
-						<div class="col-sm-4">
-							<img src="images/saksham.jpeg" class="logo" alt="Saksham Tikoo">
-						</div>
-						<div class="col-sm-8">
-							<ul class="info-list">
-								<li>
-									<strong>Full Name:</strong>
-									<div>Saksham Tikoo</div>
-								</li>
-								<li>
-									<strong>Place:</strong>
-									<div>Jammu, Jammu & Kashmir</div>
-								</li>
-								<li>
-									<strong>Email:</strong>
-									<div>tikoosaksham@icloud.com</div>
-								</li>
-							</ul>
-						</div>
-					</div>
-					<h4>
-						I am a problem solver dedicated to leveraging technology to improve lives. Currently working as a Software
-						Engineer at Morgan Stanley, I focus on Java, Spring Boot, Angular, DB2, MongoDB, Hazelcast, and Redis. My
-						work includes significant contributions to projects aimed at redesigning and optimizing systems, including
-						the development of a unified caching solution that reduced processing time by up to 80%.
-						<br>
-						During my undergraduate studies at Veermata Jijabai Technological Institute (VJTI), I published a research
-						paper
-						in IEEE - 14th ICCCNT International Conference and led multiple projects
-						that enhanced my technical expertise and understanding of real-world applications. For instance, I developed
-						Nirman, a web application using Python and JavaScript, to scrape and categorize data into legal and illegal
-						from the dark web. I
-						also created VJTI Helper, a React Native app designed to streamline student activities like attendance and
-						GPA tracking, utilizing Firebase for secure data management. Additionally, I developed Visualize, an
-						interactive tool that demonstrates pathfinding algorithms, improving user comprehension through visual
-						learning.
+  <!-- Floating top app bar -->
+  <div class="topbar-wrap">
+    <header id="topbar" class="topbar">
+      <a class="brand" href="#top" aria-label="Saksham Tikoo, back to top">
+        <img class="brand-face" src="./images/avatar-face.webp" alt="" width="36" height="36">
+        <span class="brand-name">Saksham Tikoo</span>
+      </a>
 
-						I have a strong foundation in computer science and a keen interest in exploring the impact GPT can have on
-						education and am eager to pursue a Master’s degree to further my knowledge and contribute to impactful
-						innovations in the field.
-					</h4>
-				</div>
-				<div class="col-sm-1"></div>
-				<div class="col-sm-4 right-column">
-					<h2>Skills and Proficiencies</h2>
-					<ul class="skill-bars">
-						<li>
-							<strong>Angular</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>AWS</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>C</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>C++</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Django</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Docker</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Firebase</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Firestore</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Flask</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Hazelcast</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Jenkins</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Java</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Javascript</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>MongoDB</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>NodeJS</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Python</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>React</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>React Native</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Redis</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>SQL</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Springboot</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>Spark</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-						<li>
-							<strong>TypeScript</strong>
-							<div class="myProgress">
-								<div class="myBar lang-bar"></div>
-							</div>
-						</li>
-					</ul>
+      <nav class="nav" aria-label="Primary">
+        <a href="#impact" class="interactive">Impact</a>
+        <a href="#systems" class="interactive">Systems</a>
+        <a href="#journey" class="interactive">Journey</a>
+        <a href="#research" class="interactive">Research</a>
+        <a href="#stack" class="interactive">Stack</a>
+      </nav>
 
-				</div>
-			</div>
-		</div>
-	</div>
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="icon-btn interactive" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M1.5 12H4M20 12h2.5M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+        </button>
+        <a class="btn btn-filled btn-sm interactive" href="#contact">Let's talk</a>
+        <button id="menu-btn" class="icon-btn interactive menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-sheet">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+    </header>
 
+    <div id="mobile-sheet" class="mobile-sheet">
+      <nav aria-label="Mobile">
+        <a href="#impact">Impact</a>
+        <a href="#systems">Systems</a>
+        <a href="#journey">Journey</a>
+        <a href="#research">Research &amp; honors</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+        <a href="./Saksham_Tikoo_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF) ↗</a>
+      </nav>
+    </div>
+  </div>
 
-	<!-- Projects -->
-	<div id="dummy" class="container-fluid text-center">
-		<h3 style="color: #B0ED60" class="project-section-title">Projects</h3>
-		<h1 style="color: white; font-family: poppins; font-size: 36px; font-weight: 900;">Check out my work</h1></br>
-		<div class="timeline">
-			<div class="entry">
-				<div class="title">
-					<h3 style="color: white;">TReLU</h3>
-					<p style="color: #B0ED60;">Research Paper</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li style="color: white;">
-							Proposed a new method to train Network Intrusion Detection Systems introducing a novel activation function
-							TReLU.
-							Implemented hybrid model of CNN and BiLSTM with SMOTE and stratified K cross validation for data
-							augmentation.
-							Paper was presented at the 14th ICCCNT 2023 and has been published in the IEEE Xplore.
-						</li>
-					</ul>
-				</div>
-			</div>
-			<div class="entry">
-				<div class="title">
-					<h3 style="color: white;">VJTI Helper</h3>
-					<p style="color: #B0ED60;">React Native, Firebase</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li style="color: white;">Developed an application for college students to keep track of the college
-							specific activities like
-							class attendance, student percentage, GPA, TODO tasks, notices, and updates from the college.
-							Stored user data in Firestore. Also used pie charts and graphs to visualize data like student’s
-							attendance.
-						</li>
-					</ul>
-				</div>
-			</div>
-			<div class="entry">
-				<div class="title">
-					<h3 style="color: white;">Nirman</h3>
-					<p style="color: #B0ED60;">Python, EJS, Javascript</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li style="color: white;">A web application to collect data from the dark web and processing it to
-							categorize relevant or
-							irrelevant data.
-							Used ConceptNet to extract intelligence and generate email requests for proprietary databases using amazon
-							SES.
-						</li>
-					</ul>
-				</div>
-			</div>
-			<div class="entry">
-				<div class="title">
-					<h3 style="color: white;">Visualize</h3>
-					<p style="color: #B0ED60;">Javascript, HTML</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li style="color: white;">Visualize is a visualizing tool that shows how different pathfinding algorithms
-							work.
-							The program's objective is to go from the start cell to the end cell using a pathfinding algorithm.
-							You can draw walls by clicking or holding down the mouse over cells. Once the algorithm has found the end
-							cell,
-							the optimal path will be illuminated in yellow.
-						</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-	</div>
+  <main id="main-content">
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-hello reveal">Hey, I'm Saksham <span class="wave-hand" aria-hidden="true">👋</span></p>
+          <h1 class="hero-title reveal" style="--d:1">
+            I build <span class="nowrap"><span class="word-shape word-shape--primary">fast</span>,</span>
+            <span class="word-shape word-shape--tertiary">reliable</span> systems
+            for Google&nbsp;Cloud.
+          </h1>
+          <p class="hero-lede reveal" style="--d:2">
+            Software Engineer on Google Cloud's Support Infrastructure team, where I've led projects end to end: low-latency gRPC services, zero-downtime Spanner migrations, and AI agents that are actually evaluated, across Cloud, Workspace, Chrome Enterprise and Maps.
+          </p>
 
-	<!-- Work Experience -->
-	<div id="projects" class="container-fluid text-center">
-		<h3 style="color: #B0ED60;">Work Experience</h3>
-		<h1 class="text-center">My history
-			includes</h1></br>
-		<!-- <h1>Check out my work</h1></br> -->
-		<div class="timeline">
+          <div class="hero-actions reveal" style="--d:3">
+            <a class="btn btn-filled btn-lg interactive" href="./Saksham_Tikoo_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              Download résumé
+            </a>
+            <button class="btn btn-tonal btn-lg interactive" type="button" data-copy-email="tikoosaksham@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+              Copy email
+            </button>
+            <a class="icon-btn icon-btn-outlined interactive" href="https://github.com/tikoosaksham" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12.02c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.84c.85 0 1.7.11 2.5.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.86l-.01 2.75c0 .27.18.58.69.48A10.02 10.02 0 0 0 22 12.02C22 6.48 17.52 2 12 2z"/></svg>
+            </a>
+            <a class="icon-btn icon-btn-outlined interactive" href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+          </div>
 
-			<div class="entry">
-				<div class="title">
-					<h3>Morgan Stanley</h3>
-					<p>Software Engineer</p>
-				</div>
+          <dl class="hero-facts reveal" style="--d:4">
+            <div><dt>Now</dt><dd>Google Cloud · SWE</dd></div>
+            <div><dt>Before</dt><dd>Morgan Stanley</dd></div>
+            <div><dt>Based in</dt><dd>Bangalore · open to relocation</dd></div>
+          </dl>
+        </div>
 
-				<div class="body">
-					<ul>
-						<li>
-							Redesigned and modernized a legacy application to provide business users with actionable insights into the
-							impact of Funds
-							and their Managers on the firm’s performance, empowering them to make data-driven, strategic decisions.
-						</li>
-						<li>
-							Implemented 2 tier caching mechanism for the application, achieving a 72% reduction in processing latency.
-							This opti-
-							mization decreased the application load time from 25 seconds to just 7 seconds.
-						</li>
-						<li>
-							Currently developing a unified caching solution using Redis and MongoDB which will serve multiple
-							applications across
-							the organization.
-						</li>
-					</ul>
-				</div>
-			</div>
+        <div class="hero-visual reveal" style="--d:2">
+          <div class="avatar-stage" id="avatar-stage">
+            <svg class="deco deco-flower" data-depth="18" aria-hidden="true"><use href="#sh-flower"/></svg>
+            <svg class="deco deco-clover" data-depth="-14" aria-hidden="true"><use href="#sh-clover"/></svg>
+            <svg class="deco deco-pill" data-depth="10" aria-hidden="true"><use href="#sh-pill"/></svg>
 
-			<div class="entry">
-				<div class="title">
-					<h3>Morgan Stanley</h3>
-					<p>Software Engineer Intern</p>
-				</div>
+            <div class="avatar-figure" data-depth="6">
+              <svg class="avatar-shape" aria-hidden="true"><use href="#sh-cookie"/></svg>
+              <img class="avatar-img" src="./images/avatar.webp" alt="Illustrated avatar of Saksham waving, wearing glasses and a navy hoodie, holding a laptop" width="720" height="960" fetchpriority="high">
+            </div>
 
-				<div class="body">
-					<ul>
-						<li>
-							Worked on redesigning an Application written 16 years back at the firm, where I upgraded the code-base to
-							Angular 12
-							improving the UI and UX making it easier to use hence bringing down the training cost.
-						</li>
-						<li>
-							Also Implemented SSO for this application to enable seamless user interaction between apps and auto
-							populate dynamic
-							fields by using access tokens. This enhanced the overall customer experience for the app.
-						</li>
-						<li>
-							Modularized the monolithic registration form which reduced the overall wait time and helped reduce UI lag.
-						</li>
-					</ul>
-				</div>
-			</div>
+            <div class="float-card float-card--role" data-depth="-22">
+              <span class="g-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.5 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.9a5.04 5.04 0 0 1-2.19 3.31v2.77h3.54c2.08-1.92 3.25-4.74 3.25-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.54-2.77c-.98.66-2.24 1.06-3.74 1.06-2.87 0-5.3-1.94-6.17-4.54H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.83 14.09A6.6 6.6 0 0 1 5.48 12c0-.73.13-1.43.35-2.09V7.07H2.18A11 11 0 0 0 1 12c0 1.78.43 3.45 1.18 4.93l3.65-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15A10.96 10.96 0 0 0 12 1 11 11 0 0 0 2.18 7.07l3.65 2.84C6.7 7.31 9.13 5.38 12 5.38z"/></svg>
+              </span>
+              <span><strong>Software Engineer</strong><small>Google Cloud</small></span>
+            </div>
 
-			<div class="entry">
-				<div class="title">
-					<h3>iMocha</h3>
-					<p>Tester and Problem Setter</p>
-				</div>
-				<div class="body">
-					<ul>
-						<li>
-							Created coding challenges based on Data Structures and Algorithms. These challenges were used by our
-							clients for
-							recruiting tech talent and were an integral part of making hiring decisions.
-						</li>
-						<li>
-							As part of my job, I also provided solutions to the problems and verified the solutions provided by
-							others.
-						</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-	</div>
+            <div class="float-card float-card--stat" data-depth="26">
+              <strong>6–10×</strong>
+              <small>faster entitlement API</small>
+            </div>
 
-	<!-- Extra Curricular -->
-	<div id="extra" class="container-fluid services_section">
-		<h3 class="text-center" style="padding-bottom: 7px;">Extra-Curricular</h3>
-		<h1 class="text-center" style="color:white">Take a Look at my non-scholastics</h1>
-		<br>
-		<div class="container">
-			<div class="services">
-				<div class="row clearfix text-justify">
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-book"></span></div>
-							<h3>Leadership</h3>
-							<div class="text">
-								As the lead of the coding cummunity of my college, CoC, I taught C++,
-								advanced DSA, web and app development.
-							</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-certificate"></span></div>
-							<h3>Events Participation</h3>
-							<div class="text">
-								<!-- <span><a href="#" target="_blank">Take a look</a></span><br> -->
-								Weather it be a Quiz, a Coding Competition, a hackathon or Paper Presentation. I have
-								participated and won in various such events.
-							</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-hand-pointer-o"></span></div>
-							<h3>Volunteering</h3>
-							<div class="text">
-								<!-- <span><a href="#" target="_blank">Take a look</a></span><br> -->
-								I have coordinated various events in leadership role as a Head for CoC,
-								organized multiple coding events in my college like “Codetracks”, “CTF” and ”Codestorm”
-							</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-anchor"></span></div>
-							<h3>Mentoring</h3>
-							<div class="text">
-								I have mentored others for by conducting several open and closed workshops and guided
-								them in their software development projects and competitive programming journey.
-							</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-dribbble"></span></div>
-							<h3>Sports</h3>
-							<div class="text">I like to play Table Tennis, Chess and Vollyball.
-								In my leisure time I do swimming and sometimes go for a bike ride</div>
-						</div>
-					</div>
-					<!--Service Column-->
-					<div class="service-column col-lg-4 col-md-6 col-sm-6 col-xs-12">
-						<div class="inner">
-							<div class="icon"><span class="fa fa-flask"></span></div>
-							<h3>Giving back</h3>
-							<div class="text">I keep myself involved with philanthrophy work, be it teaching underpriviledged children
-								or cleaning beaches on weekends or reviewing resumes of specially abled students.
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+            <div class="float-chip" data-depth="-10">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>
+              Incident Commander
+            </div>
+          </div>
+        </div>
+      </div>
 
-	<!-- Contact -->
-	<div id="contact" class="container-fluid bg-black">
-		<div class="row">
-			<p class="col-sm-7 contact-title">I would love to hear from you. Feel free to reach out.</p>
-		</div>
-		<div class="row">
-			<div class="col-sm-4 address-icons">
-				<p><span class="glyphicon glyphicon-map-marker"></span> Jammu, Jammu & Kashmir</p>
-				<p><span class="glyphicon glyphicon-envelope"></span> tikoosaksham@icloud.com</p>
-			</div>
-			<div class="col-sm-1"></div>
-			<div class="col-sm-7 slideanim">
-				<form action="contact-form.php" method="post">
-					<div class="row">
-						<div class="col-sm-6 form-group">
-							<input class="form-control" id="name" name="name" placeholder="Name" type="text" required>
-						</div>
-						<div class="col-sm-6 form-group">
-							<input class="form-control" id="email" name="email" placeholder="Email" type="email" required>
-						</div>
-					</div>
-					<textarea class="form-control" id="comments" name="comments" placeholder="Comment" rows="5"
-						required></textarea><br>
-					<div class="row">
-						<div class="col-sm-12 form-group">
-							<button class="btn btn-lg btn-default pull-right send-btn" type="submit">Send</button>
-						</div>
-					</div>
-				</form>
-			</div>
-		</div>
-	</div>
+      <!-- Stack marquee -->
+      <div class="marquee" aria-label="Technologies I work with">
+        <div class="marquee-track">
+          <ul>
+            <li>Java</li><li>Kotlin</li><li>Python</li><li>gRPC</li><li>Protobuf</li><li>Cloud Spanner</li><li>Distributed SQL</li><li>Pub/Sub</li><li>Beam</li><li>Google Tink</li><li>LLM agents</li><li>Offline evals</li><li>TypeScript</li><li>Angular</li><li>React</li><li>Spring Boot</li><li>Hazelcast</li><li>MongoDB</li>
+          </ul>
+          <ul aria-hidden="true">
+            <li>Java</li><li>Kotlin</li><li>Python</li><li>gRPC</li><li>Protobuf</li><li>Cloud Spanner</li><li>Distributed SQL</li><li>Pub/Sub</li><li>Beam</li><li>Google Tink</li><li>LLM agents</li><li>Offline evals</li><li>TypeScript</li><li>Angular</li><li>React</li><li>Spring Boot</li><li>Hazelcast</li><li>MongoDB</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-	<!-- Footer -->
-	<footer class="container-fluid text-center" style="padding-bottom:20px">
-		<a href="#myPage" title="To Top">
-			<span class="glyphicon glyphicon-chevron-up"></span>
-		</a>
-		<div class="footer-credits">
-			Designed and Developed by
-			<a href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank" style="color: #B0ED60">Saksham Tikoo</a>
-		</div>
-		<div>
-			<img src="images/bootstrap.png" alt="Bootstrap" title="Bootstrap">
-		</div>
-	</footer>
+    <!-- ========== IMPACT BENTO ========== -->
+    <section id="impact" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">By the numbers</p>
+          <h2>Impact I can point to.</h2>
+          <p class="section-sub">Every number below is measured in production or at 2× peak staging load. No vanity metrics.</p>
+        </header>
 
-	<script>
-		$(document).ready(function () {
-			$(".navbar a, footer a[href='#myPage'], #about a").on('click', function (event) {
-				if (this.hash !== "") {
-					// Prevent default anchor click behavior
-					event.preventDefault();
-					// Store hash
-					var hash = this.hash;
-					// Using jQuery's animate() method to add smooth page scroll
-					$('html, body').animate({
-						scrollTop: $(hash).offset().top
-					}, 900, function () {
-						// Add hash (#) to URL when done scrolling (default click behavior)
-						window.location.hash = hash;
-					});
-				}
-			});
+        <div class="bento">
+          <article class="tile tile-hero reveal">
+            <p class="tile-label">Entitlement API, median latency</p>
+            <p class="tile-number">6–10×</p>
+            <p class="tile-title">faster, with a 4.5× drop at p99</p>
+            <div class="latency-bars" aria-hidden="true">
+              <div class="lb-row"><span>Before</span><div class="lb-track"><i style="--w:100%"></i></div></div>
+              <div class="lb-row"><span>After</span><div class="lb-track"><i class="lb-new" style="--w:13%"></i></div><b>18–29 ms</b></div>
+            </div>
+            <p class="tile-foot">Over 85% less downstream fan-out. Shipped via shadow dark-launch with full parity.</p>
+            <svg class="tile-shape" aria-hidden="true"><use href="#sh-burst"/></svg>
+          </article>
 
-			$(window).scroll(function () {
-				$(".slideanim").each(function () {
-					var pos = $(this).offset().top;
+          <article class="tile tile-tertiary reveal" style="--d:1">
+            <p class="tile-number">&gt;<span data-count="99">99</span>%</p>
+            <p class="tile-title">fewer 40-minute pipeline timeouts</p>
+            <p class="tile-foot">9.1× faster p90 sync · 50% less worker RAM</p>
+          </article>
 
-					var winTop = $(window).scrollTop();
-					if (pos < winTop + 600) {
-						$(this).addClass("slide");
-					}
-				});
-			});
-		});
-		(function ($) {
-			$(document).ready(function () {
-				// fade in .navbar
-				$(function () {
-					$(window).scroll(function () {
-						// set distance user needs to scroll before we start fadeIn
-						if ($(this).scrollTop() > 100) {
-							$('.navbar').fadeIn();
-						} else {
-							$('.navbar').fadeOut();
-						}
-					});
-				});
-			});
-		}(jQuery));
+          <article class="tile tile-green reveal" style="--d:2">
+            <p class="tile-number"><span data-count="37">37</span>M</p>
+            <p class="tile-title">rows moved to Spanner with zero downtime</p>
+            <p class="tile-foot">Dual-writes, circuit breakers, automated RTBF</p>
+          </article>
 
-	</script>
+          <article class="tile tile-inverse reveal" style="--d:1">
+            <p class="tile-number">~<span data-count="200">200</span><small>ns</small></p>
+            <p class="tile-title">lookups in a zero-PII priority cache</p>
+            <p class="tile-foot">Tink HMAC-SHA256 · over 10× less heap</p>
+          </article>
 
+          <article class="tile tile-secondary reveal" style="--d:2">
+            <p class="tile-number"><span data-count="2000" data-format="comma">2,000</span>+</p>
+            <p class="tile-title">enterprise accounts protected as Incident Commander</p>
+          </article>
+
+          <article class="tile tile-surface reveal" style="--d:3">
+            <p class="tile-number">&gt;<span data-count="60">60</span>%</p>
+            <p class="tile-title">of product onboarding reduced to a single config edit</p>
+            <p class="tile-foot">3,200+ lines of agent boilerplate removed</p>
+            <svg class="tile-shape tile-shape--soft" aria-hidden="true"><use href="#sh-clover"/></svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SYSTEMS ========== -->
+    <section id="systems" class="section">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">Selected systems</p>
+            <h2>Things I've designed and shipped.</h2>
+            <p class="section-sub">Tap any card for the problem, the architecture and the measured outcome.</p>
+          </div>
+          <div class="chip-group" role="group" aria-label="Filter systems">
+            <button class="filter-chip interactive selected" type="button" data-filter="all" aria-pressed="true"><svg class="chip-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>All</button>
+            <button class="filter-chip interactive" type="button" data-filter="distributed" aria-pressed="false"><svg class="chip-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>Distributed</button>
+            <button class="filter-chip interactive" type="button" data-filter="data" aria-pressed="false"><svg class="chip-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>Data</button>
+            <button class="filter-chip interactive" type="button" data-filter="ai" aria-pressed="false"><svg class="chip-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>AI</button>
+            <button class="filter-chip interactive" type="button" data-filter="reliability" aria-pressed="false"><svg class="chip-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>Reliability</button>
+          </div>
+        </header>
+
+        <div class="systems-grid">
+          <button class="sys-card sys-card--wide interactive reveal" type="button" data-category="distributed" data-open-arch="entitlement" data-tone="primary">
+            <span class="sys-shape" aria-hidden="true"><svg><use href="#sh-cookie"/></svg><b>01</b></span>
+            <span class="sys-kicker">Distributed systems · gRPC</span>
+            <span class="sys-title">Signal-driven gRPC entitlement engine</span>
+            <span class="sys-desc">Replaced an 8-backend synchronous fan-out with declarative read planning and one batched UNION ALL Spanner read.</span>
+            <span class="sys-foot"><span class="sys-metric">6–10× faster</span><span class="sys-open">Deep dive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+          </button>
+
+          <button class="sys-card interactive reveal" style="--d:1" type="button" data-category="distributed reliability" data-open-arch="cache" data-tone="tertiary">
+            <span class="sys-shape" aria-hidden="true"><svg><use href="#sh-clover"/></svg><b>02</b></span>
+            <span class="sys-kicker">Security · caching</span>
+            <span class="sys-title">Privacy-preserving priority cache</span>
+            <span class="sys-desc">Lock-free in-process lookups over ephemeral HMAC digests loaded from sharded SSTable snapshots.</span>
+            <span class="sys-foot"><span class="sys-metric">~200 ns · zero PII</span><span class="sys-open">Deep dive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+          </button>
+
+          <button class="sys-card interactive reveal" type="button" data-category="distributed data" data-open-arch="registry" data-tone="green">
+            <span class="sys-shape" aria-hidden="true"><svg><use href="#sh-arch"/></svg><b>03</b></span>
+            <span class="sys-kicker">Platform · compilers</span>
+            <span class="sys-title">Declarative product registry &amp; SQL compiler</span>
+            <span class="sys-desc">One Protobuf source of truth replaced metadata duplicated across 9+ services, with golden-tested generated SQL.</span>
+            <span class="sys-foot"><span class="sys-metric">&gt;60% single-edit</span><span class="sys-open">Deep dive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+          </button>
+
+          <button class="sys-card interactive reveal" style="--d:1" type="button" data-category="data" data-open-arch="spanner" data-tone="secondary">
+            <span class="sys-shape" aria-hidden="true"><svg><use href="#sh-pill"/></svg><b>04</b></span>
+            <span class="sys-kicker">Storage · pipelines</span>
+            <span class="sys-title">Zero-downtime Spanner migration</span>
+            <span class="sys-desc">37M-row cutover to geo-replicated Spanner, plus re-tuned batch SQL that stopped 40-minute timeouts.</span>
+            <span class="sys-foot"><span class="sys-metric">9.1× faster p90</span><span class="sys-open">Deep dive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+          </button>
+
+          <button class="sys-card interactive reveal" style="--d:2" type="button" data-category="ai" data-open-arch="ai" data-tone="tertiary">
+            <span class="sys-shape" aria-hidden="true"><svg><use href="#sh-flower"/></svg><b>05</b></span>
+            <span class="sys-kicker">AI systems · evals</span>
+            <span class="sys-title">On-call triage agent &amp; LLM factory</span>
+            <span class="sys-desc">An autonomous triage agent with ablation suites, injection hardening and weekly drift checks.</span>
+            <span class="sys-foot"><span class="sys-metric">−3,200 LoC</span><span class="sys-open">Deep dive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+          </button>
+
+          <button class="sys-card sys-card--wide sys-card--full interactive reveal" type="button" data-category="reliability distributed" data-open-arch="reliability" data-tone="primary">
+            <span class="sys-shape" aria-hidden="true"><svg><use href="#sh-burst"/></svg><b>06</b></span>
+            <span class="sys-kicker">Reliability · full-stack</span>
+            <span class="sys-title">Multi-tenant on-call portal &amp; outage simulator</span>
+            <span class="sys-desc">One portal for rollouts, flags and pages with 2-way Docs handover sync, AI Q&amp;A, and a fault-injection "Wheel of Misfortune".</span>
+            <span class="sys-foot"><span class="sys-metric">Adopted by multiple rotations</span><span class="sys-open">Deep dive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== JOURNEY ========== -->
+    <section id="journey" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Journey</p>
+          <h2>Where I've been building.</h2>
+        </header>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline-rail" aria-hidden="true"><span id="timeline-fill"></span></div>
+
+          <article class="tl-item reveal">
+            <div class="tl-node tl-node--primary" aria-hidden="true"><svg><use href="#sh-cookie"/></svg><span>G</span></div>
+            <div class="tl-card tl-card--featured">
+              <div class="tl-head">
+                <div>
+                  <h3>Software Engineer, Google Cloud</h3>
+                  <p class="tl-org">Google · Support Infrastructure &amp; Platform Engineering · Bangalore</p>
+                </div>
+                <span class="date-chip">Jun 2025 – now</span>
+              </div>
+              <div class="badge-row">
+                <span class="badge">Java &amp; API Readability reviewer</span>
+                <span class="badge">Primary Incident Commander</span>
+              </div>
+              <ul class="tl-list">
+                <li><strong>Bundled entitlements across 6 microservices.</strong> Wrote the architecture and UAT plan, then shipped to 100% GA via shadow dark-launch with zero SLA leakage.</li>
+                <li><strong>Low-latency entitlement engine.</strong> Collapsed 6 sequential queries into one batched read: 6–10× faster median, 4.5× lower p99, over 85% less fan-out.</li>
+                <li><strong>Overbilling prevention.</strong> Pub/Sub lifecycle workflows plus an async promise graph that fixed an offline auto-renewal race condition.</li>
+                <li><strong>Spanner &amp; pipelines.</strong> Led a 37M-row dual-write migration; cut 40+ min timeouts by over 99%, 9.1× faster p90 sync, 50% less RAM.</li>
+                <li><strong>Production AI.</strong> Evaluated on-call triage agent, a Protobuf LLM factory (−3,200 LoC), ops portals and IDE plugins.</li>
+                <li><strong>Incident command.</strong> Primary IC for high-severity incidents affecting 2,000+ enterprise accounts; formalized SLOs and mTLS hardening.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-node tl-node--secondary" aria-hidden="true"><svg><use href="#sh-clover"/></svg><span>MS</span></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>Software Engineer</h3>
+                  <p class="tl-org">Morgan Stanley · Institutional Analytics &amp; Wealth Management · Mumbai</p>
+                </div>
+                <span class="date-chip">Aug 2023 – Mar 2025</span>
+              </div>
+              <ul class="tl-list">
+                <li><strong>Two-tier caching platform.</strong> Built a Hazelcast + MongoDB aggregation layer for fund-performance analytics: 72% faster, p95 load time from 25 s to 7 s.</li>
+                <li><strong>Modernization &amp; SSO.</strong> Moved monolithic .NET reporting apps to Spring Boot microservices and Angular with enterprise SSO token propagation.</li>
+              </ul>
+              <p class="tl-note">Also interned here, May – Jul 2022.</p>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-node tl-node--tertiary" aria-hidden="true"><svg><use href="#sh-flower"/></svg><span>V</span></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>B.Tech, Computer Engineering</h3>
+                  <p class="tl-org">Veermata Jijabai Technological Institute (VJTI) · Mumbai</p>
+                </div>
+                <span class="date-chip">2019 – 2023</span>
+              </div>
+              <div class="badge-row">
+                <span class="badge badge--neutral">CGPA 8.83 / 10</span>
+                <span class="badge badge--neutral">Head, Community of Coders</span>
+              </div>
+              <p class="tl-text">Led VJTI's flagship programming club, teaching C++, data structures and algorithms to 200+ students.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RESEARCH, PROJECTS, HONORS ========== -->
+    <section id="research" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Research, side projects &amp; honors</p>
+          <h2>Beyond the day job.</h2>
+        </header>
+
+        <div class="research-grid">
+          <article class="paper-card reveal">
+            <svg class="paper-shape" aria-hidden="true"><use href="#sh-flower"/></svg>
+            <span class="assist-chip">IEEE Xplore · ICCCNT 2023</span>
+            <h3>TReLU: a new activation function for network intrusion detection</h3>
+            <p>Proposed TReLU with a hybrid CNN–BiLSTM model, SMOTE augmentation and stratified k-fold validation for high-accuracy intrusion detection.</p>
+            <a class="btn btn-filled interactive" href="https://doi.org/10.1109/icccnt56998.2023.10306887" target="_blank" rel="noopener noreferrer">
+              Read the paper
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <a class="project-card interactive reveal" style="--d:1" href="https://github.com/tikoosaksham/path-finder" target="_blank" rel="noopener noreferrer">
+            <div class="project-art project-art--grid" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="project-body">
+              <h3>Pathfinding visualizer <span aria-hidden="true">↗</span></h3>
+              <p>Dijkstra, A*, BFS/DFS, maze generation, MSTs and topological sort, animated in the browser.</p>
+              <div class="mini-chips"><span>JavaScript</span><span>Graphs</span></div>
+            </div>
+          </a>
+
+          <a class="project-card interactive reveal" style="--d:2" href="https://github.com/tikoosaksham/brief-ios" target="_blank" rel="noopener noreferrer">
+            <div class="project-art project-art--phone" aria-hidden="true">
+              <div class="phone"><i></i><i></i><i></i><i class="short"></i></div>
+            </div>
+            <div class="project-body">
+              <h3>Brief: local-first daily brief <span aria-hidden="true">↗</span></h3>
+              <p>A zero-dependency Material 3 mobile web app for offline daily briefings with client-side persistence.</p>
+              <div class="mini-chips"><span>Material 3</span><span>PWA</span></div>
+            </div>
+          </a>
+        </div>
+
+        <div class="honors-row">
+          <div class="honor reveal"><strong>Top 5%</strong><span>ICPC 2021–22 Regionalist, of 4,992 teams</span></div>
+          <div class="honor reveal" style="--d:1"><strong>1851</strong><span>CodeChef rating (4★)</span></div>
+          <div class="honor reveal" style="--d:2"><strong>1580</strong><span>Codeforces rating (Specialist)</span></div>
+          <div class="honor reveal" style="--d:3"><strong>200+</strong><span>students taught C++ &amp; DSA as head of VJTI's coding club</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STACK ========== -->
+    <section id="stack" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Toolbox</p>
+          <h2>What I reach for.</h2>
+        </header>
+
+        <div class="stack-grid">
+          <div class="stack-card reveal">
+            <h3>Languages</h3>
+            <div class="skill-wrap"><span>Java</span><span>Python</span><span>Kotlin</span><span>TypeScript</span><span>JavaScript</span><span>C++</span><span>SQL</span><span>Bash</span></div>
+          </div>
+          <div class="stack-card reveal" style="--d:1">
+            <h3>Distributed systems</h3>
+            <div class="skill-wrap"><span>gRPC</span><span>Protobuf</span><span>Pub/Sub</span><span>Async workflows</span><span>Spring Boot</span><span>Node.js</span><span>mTLS</span><span>Shadow launches</span></div>
+          </div>
+          <div class="stack-card reveal" style="--d:2">
+            <h3>Data &amp; storage</h3>
+            <div class="skill-wrap"><span>Cloud Spanner</span><span>Sharding</span><span>Dual-write migrations</span><span>Beam / MapReduce</span><span>BigQuery</span><span>Hazelcast</span><span>MongoDB</span><span>Redis</span></div>
+          </div>
+          <div class="stack-card reveal" style="--d:3">
+            <h3>AI, reliability &amp; UI</h3>
+            <div class="skill-wrap"><span>LLM agents</span><span>RAG</span><span>Offline evals</span><span>Drift detection</span><span>SLOs</span><span>Incident command</span><span>Google Tink</span><span>React</span><span>Angular</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow--on-primary">Say hello</p>
+            <h2>Let's build something resilient.</h2>
+            <p>Open to senior software engineering roles in distributed systems and applied AI, anywhere in the world. Happy to relocate, including roles that need visa sponsorship.</p>
+            <div class="contact-actions">
+              <a class="btn btn-on-primary btn-lg interactive" href="mailto:tikoosaksham@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+                tikoosaksham@gmail.com
+              </a>
+              <a class="btn btn-outline-on-primary btn-lg interactive" href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a class="btn btn-outline-on-primary btn-lg interactive" href="./Saksham_Tikoo_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé ↗</a>
+            </div>
+          </div>
+          <div class="contact-visual" aria-hidden="true">
+            <div class="avatar-figure">
+              <svg class="avatar-shape"><use href="#sh-cookie"/></svg>
+              <img class="avatar-img" src="./images/avatar.webp" alt="" width="720" height="960" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>© 2026 Saksham Tikoo · Built with Material 3, no frameworks</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="https://github.com/tikoosaksham" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/sakshamtikoo/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button id="print-page-btn" type="button">Print</button>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Deep-dive dialog -->
+  <dialog id="arch-dialog" class="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <div>
+          <span id="dialog-domain" class="sys-kicker"></span>
+          <h3 id="dialog-title" class="dialog-title"></h3>
+        </div>
+        <button class="icon-btn interactive" type="button" data-close-dialog aria-label="Close">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <span id="dialog-outcome" class="outcome-chip"></span>
+      <div class="dialog-sections">
+        <div class="dialog-block"><div class="dialog-label">Problem</div><p id="dialog-challenge"></p></div>
+        <div class="dialog-block"><div class="dialog-label">Architecture</div><p id="dialog-arch"></p></div>
+        <div class="dialog-block dialog-block--impact"><div class="dialog-label">Measured outcome</div><p id="dialog-impact"></p></div>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn btn-tonal btn-sm interactive" type="button" data-close-dialog>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="snackbar" class="snackbar" role="status" aria-live="polite"></div>
+
+  <script src="./js/main.js"></script>
 </body>
 
 </html>
